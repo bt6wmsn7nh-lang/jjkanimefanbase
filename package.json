@@ -1,0 +1,13 @@
+{
+  "name": "jjk-cursed-archive",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Animated Jujutsu Kaisen fan site for Render",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
